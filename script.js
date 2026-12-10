@@ -50,10 +50,10 @@
     }
   };
   setSrc("img-knock", cats.knock, media.knockStill);
-  setSrc("img-shy-dog", "assets/shydog.jpg");
+  setSrc("img-shy-dog", media.shyDog, "assets/shydog.jpg");
   setSrc("gif-room", cats.room);
   setSrc("gif-happy", cats.happy);
-  setSrc("crying-cat-img", window.CRYING_CAT_DATA_URI);
+  setSrc("crying-cat-img", window.CRYING_CAT_DATA_URI, "assets/crying-cat.jpg");
 
   // Sequential window transitions
   let current = 1;
