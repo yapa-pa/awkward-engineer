@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>hi 🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <main class="stage">
+    <div class="stage-shell">
+      <div class="dots" aria-hidden="true">
+        <span class="dot is-active" data-dot="1"></span>
+        <span class="dot" data-dot="2"></span>
+        <span class="dot" data-dot="3"></span>
+        <span class="dot" data-dot="4"></span>
+      </div>
+
+      <!-- Window 1: Knock Knock GIF (Jack Nicholson) -->
+      <section class="window is-active" data-step="1">
+        <div class="gif-frame">
+          <img id="img-knock" class="gif" src="" alt="Knock knock" referrerpolicy="no-referrer" />
+        </div>
+        <p class="speech" id="step1-text">
+          knock knock... is this you searching for an awkward, nerdy computer engineer?
+        </p>
+        <button type="button" class="btn primary next-btn" id="step1-btn" data-next="2">
+          open
+        </button>
+      </section>
+
+      <!-- Window 2: Shy dog at the door -->
+      <section class="window" data-step="2">
+        <div class="gif-frame">
+          <img id="img-shy-dog" class="gif" src="assets/shydog.jpg" alt="Shy dog at the door" />
+        </div>
+        <p class="speech" id="step2-text">
+          didn't know how to send a normal DM without making it weird, so i made this instead
+        </p>
+        <button type="button" class="btn primary next-btn" id="step2-btn" data-next="3">
+          next
+        </button>
+      </section>
+
+      <!-- Window 3: Room + cute pills -->
+      <section class="window" data-step="3">
+        <div class="gif-frame">
+          <img id="gif-room" class="gif" src="" alt="Cat meme" referrerpolicy="no-referrer" />
+        </div>
+        <p class="msg" id="step3-title">
+          about your question: yeah, we mostly just stay in our rooms.
+        </p>
+        <div class="sticker-cloud" id="sticker-cloud"></div>
+        <button type="button" class="btn primary next-btn" id="step3-btn" data-next="4">
+          next
+        </button>
+      </section>
+
+      <!-- Window 4: Question with crying cat meme -->
+      <section class="window" data-step="4">
+        <div id="ask-view">
+          <div class="gif-frame">
+            <img id="crying-cat-img" class="gif" src="" alt="Pleading cat" />
+          </div>
+          <p class="ask-title" id="ask-text">do you want to talk with me on reddit?</p>
+          <div class="btn-row">
+            <button type="button" class="btn primary" id="yes-btn">yes</button>
+            <button type="button" class="btn secondary" id="no-btn">no</button>
+          </div>
+        </div>
+
+        <div id="yes-view" class="hidden">
+          <div class="gif-frame">
+            <img id="gif-happy" class="gif" src="" alt="Happy cat with heart" referrerpolicy="no-referrer" />
+          </div>
+          <p class="msg" id="yes-text">nice! message me on reddit</p>
+          <a class="btn primary" id="reddit-link" href="https://www.reddit.com/user/AgentWaste5558/" target="_blank" rel="noopener noreferrer">
+            message me on reddit
+          </a>
+          <p class="handle" id="reddit-handle">u/AgentWaste5558</p>
+        </div>
+
+        <div id="no-view" class="hidden">
+          <p class="msg final-no" id="no-text">all good, have a lovely day 🌸</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/crying-cat.js"></script>
+  <script src="assets/uploaded-media.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
